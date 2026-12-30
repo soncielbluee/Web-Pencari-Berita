@@ -1,0 +1,21 @@
+[theme]
+base = "light"
+primaryColor = "#D9482B"
+backgroundColor = "#F8EFDC"
+secondaryBackgroundColor = "#FFFCF4"
+textColor = "#1F2A37"
+linkColor = "#2150B5"
+borderColor = "#1F2A37"
+showWidgetBorder = true
+baseRadius = "small"
+font = "sans-serif"
+headingFont = "serif"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+maxUploadSize = 50
+
+[client]
+toolbarMode = "minimal"
